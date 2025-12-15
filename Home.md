@@ -1,7 +1,7 @@
 The Internet Safety Plan is an all-in-one, parent-focused platform for managing a healthy and safe internet environment at home.
  This project was originally planned to be an app, but I since pivoted and created the [Internet Safety Plan website](https://internetsafetyplan.com/). The purpose of this repo is now just to highlight my development capabilities.
 
-Since I do not have a deployed demo instance yet, this Wiki serves as a walkthrough of key aspects of this project and the skills & knowledge I gained from doing this. Feel free to jump to any section that is of interest to you.
+Since I do not have a deployed demo instance yet, this Wiki serves as a walkthrough of key aspects of this project and the skills & knowledge I gained from doing this. Feel free to jump to any section that is of interest to you. 
 
 # Table of Contents
 - [Overview](#introduction)
@@ -16,7 +16,10 @@ Since I do not have a deployed demo instance yet, this Wiki serves as a walkthro
 - [Frontend](#frontend)
 
 # Overview
-This app was created based on my love of helping parents keep their children safe and responsible online and a desire to provide broader support than I could through one-on-one consulting sessions. I built it with a strong intention of having it become an actual, sellable product, so I was very careful to build it with clean code and solid architecture.
+This app was created based on my love of helping parents keep their children safe and responsible online and a desire to provide broader support than I could through one-on-one consulting sessions. I built it with a strong intention of having it become an actual, sellable product, so I was very careful to build it with clean code and solid architecture. Here's a quick demo of the frontend:
+
+https://github.com/user-attachments/assets/56d59f0a-90a5-4c6a-9162-93ca17236ded
+
 
 ## AI Usage
 The vast majority of the code was written in 2022 before the original release of ChatGPT, without any AI assistance. Various snippets of functionality and project design decisions have been taken and modified from online tutorials, Stack Overflow, AI chat prompts (for more recent development work), etc., but I have been solely responsible for adjusting it, QA'ing, and implementing it.
